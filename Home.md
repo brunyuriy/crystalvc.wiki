@@ -23,8 +23,8 @@ Haochen Wei,
 
 ## Videos ##
 
-[![](http://www.cs.washington.edu/homes/brun/video/Brun11esecfse/FirstFrame.png)](http://www.cs.washington.edu/homes/brun/video/Brun11esecfse)
-[Click here to watch the presentation describing Crystal and its underlying technique](http://www.cs.washington.edu/homes/brun/video/Brun11esecfse)  (presented at [ESEC/FSE 2011](http://2011.esec-fse.org/)).
+[![](http://people.cs.umass.edu/~brun/video/Brun11esecfse/FirstFrame.png)](http://people.cs.umass.edu/~brun/video/Brun11esecfse/)
+[Click here to watch the presentation describing Crystal and its underlying technique](http://people.cs.umass.edu/~brun/video/Brun11esecfse/)  (presented at [ESEC/FSE 2011](http://2011.esec-fse.org/)).
 
 ### Other fun (but free of academic content) videos advertising our work: ###
 
