@@ -2,12 +2,13 @@
 
 [Crystal](http://crystalvc.googlecode.com) requires read-access to your co-workers' repositories. This document describes how to do this via Dropbox. There are four steps:
 
-  1. [Install Dropbox](SharingRepositoriesUsingDropbox#1._Install_Dropbox.md)
+  1. [Install Dropbox](#installdropbox)
   1. [Create the Dropbox folder](SharingRepositoriesUsingDropbox#2._Create_the_Dropbox_folder.md)
   1. [Link your repository to Dropbox](SharingRepositoriesUsingDropbox#3._Link_your_repository_to_Dropbox.md)
   1. [Use Crystal with Dropbox](SharingRepositoriesUsingDropbox#4._Use_Crystal_with_Dropbox.md)
 
 # 1. Install Dropbox #
+<a name="installdropbox"></a>
 
 Sign up for [Dropbox](http://www.dropbox.com) and install the application.
 
