@@ -1,6 +1,6 @@
 # Crystal User Manual #
 
-<a href='http://code.google.com/p/crystalvc/downloads/detail?name=crystal_2.0.20111120.jar'><img src='http://crystalvc.googlecode.com/hg/webpage/download.png' alt='download Crystal' height='75' /></a>
+<a href='https://github.com/brunyuriy/crystalvc/raw/master/releases/crystal_2.0.20111120.jar'><img src='http://crystalvc.googlecode.com/hg/webpage/download.png' alt='download Crystal' height='75' /></a>
 
 ## Table of Contents: ##
 
@@ -36,7 +36,7 @@ Crystal examines commits. It does not examine your working copy — your uncommi
   * If conflicts occur, Crystal informs developers early, so they may resolve these conflicts quickly. Long-established conflicts can be much harder to resolve.
   * If changes are made without conflicts, Crystal gives developers confidence to merge their changes without fearing unanticipated side effects.
 
-[Download Crystal](http://crystalvc.googlecode.com/hg/webpage/crystal.jar)
+[Download Crystal](https://github.com/brunyuriy/crystalvc/raw/master/releases/crystal_2.0.20111120.jar)
 
 <a name="How_to_run_Crystal"></a>
 # How to run Crystal #
