@@ -14,7 +14,7 @@
     * [Action](#Action)
     * [Guidance](#Guidance)
   * [Configuration file format](#Configuration_file_format)
-  * [Making your repository available to your co-workers](#Making_your_repository_available_to_your_co-workers)
+  * [Making your repository available to your co-workers](#Making_your_repository_available_to_your_coworkers)
     * [Making a copy of your repository](#Making_a_copy_of_your_repository)
   * [Troubleshooting](#Troubleshooting)
   * [Log files](#Log_files)
@@ -179,7 +179,7 @@ The <code>source</code> element has four attributes. The first two are required 
 </li><li><code>commonParent</code>: the shortName of the repository that is the common parent between your repository and the repository this source element represents. Most often, the common parent is the master repository. Crystal needs to know the common parent to determine the guidance information; if you do not supply the commonParent attribute, Crystal will not report any guidance and all relationship icons will appear solid.<br>
 </li><li><code>RemoteHG</code>: only necessary if the <code>--remotecmd</code> option is necessary to specify the path to <code>hg</code> on the server where the repository this source element represents resides; the value of this element is passed directly to the <code>hg</code> command with the <code>--remotecmd</code> option.</li></ul>
 
-<a name="Making_your_repository_avaliable_to_your_co-workers"></a>
+<a name="Making_your_repository_avaliable_to_your_coworkers"></a>
 # Making your repository available to your co-workers #
 
 The more of your co-workers' repositories you have read access to, the more useful Crystal will be. This section explains how to make your repositories (your clones) available to a co-worker.<br>
