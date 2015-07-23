@@ -218,7 +218,7 @@ Crystal maintains two log files to help with diagnosing unexpected problems. One
 <br>
 <h1>Publications</h1>
 
-See the <a href='Publications.md'>publications</a> page for the most recent list of publications about Crystal.<br>
+See the <a href='https://github.com/brunyuriy/crystalvc/wiki/Publications'>publications</a> page for the most recent list of publications about Crystal.<br>
 <br>
 <h1>Acknowledgements</h1>
 
@@ -227,6 +227,6 @@ This work is supported by Microsoft Research through the Software Engineering In
 <h1>Contacts</h1>
 
 Crystal is designed and developed by<br>
-<a href='http://people.cs.umass.edu/~brun'>Yuriy Brun</a>, <a href='http://www.cs.uwaterloo.ca/~rtholmes'>Reid Holmes</a>, <a href='http://www.cs.washington.edu/homes/mernst'>Michael Ernst</a>, and <a href='http://www.cs.washington.edu/homes/notkin'>David Notkin</a>.<br>
+<a href='http://people.cs.umass.edu/~brun'>Yuriy Brun</a>, <a href='http://www.cs.ubc.ca/~rtholmes/'>Reid Holmes</a>, <a href='http://www.cs.washington.edu/homes/mernst'>Michael Ernst</a>, and <a href='http://www.cs.washington.edu/homes/notkin'>David Notkin</a>.<br>
 <br>
 <a href='mailto:crystalvc@googlegroups.com'>Email us</a> with any questions.
