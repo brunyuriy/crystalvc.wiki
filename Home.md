@@ -2,7 +2,7 @@
 
 ## Crystal helps developers learn about and prevent collaborative conflicts. ##
 
-When developers collaborate, they often run into conflicts.  Crystal runs in the background and informs developers whenever developers' changes conflict.  Crystal can detect textual, build, and testing conflicts.  (See the [Crystal user manual](CrystalUserManual.md)).
+When developers collaborate, they often run into conflicts.  Crystal runs in the background and informs developers whenever developers' changes conflict.  Crystal can detect textual, build, and testing conflicts.  (See the <a href="https://github.com/brunyuriy/crystalvc/wiki/CrystalUserManual">Crystal user manual</a>.)
 
 ## Publications about Crystal and speculative analysis ##
 
