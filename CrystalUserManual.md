@@ -192,7 +192,7 @@ File system sharing<br>
 <blockquote>You can either grant your co-worker read permission to your repository, or you can copy your repository to a location that your co-worker can read.</blockquote>
 
 Dropbox sharing<br>
-<blockquote>You can use the <a href='http://www.dropbox.com'>Dropbox</a> file sharing service to share your repository with your co-workers. This approach has several benefits: changes are copied immediately, and the same technique works for all co-workers. For full details, see the document <a href='SharingRepositoriesUsingDropbox.md'>Sharing repositories using Dropbox</a>.</blockquote>
+<blockquote>You can use the <a href='http://www.dropbox.com'>Dropbox</a> file sharing service to share your repository with your co-workers. This approach has several benefits: changes are copied immediately, and the same technique works for all co-workers. For full details, see the document <a href='https://github.com/brunyuriy/crystalvc/wiki/SharingRepositoriesUsingDropbox'>Sharing repositories using Dropbox</a>.</blockquote>
 
 Http sharing<br>
 <blockquote>The http sharing approach is often easier, but it only works if you have access to a machine that runs a web server. Either make your repository accessible via http, or periodically copy your repository to a location that is accessible via http. In other words, the location will be a directory that has a http: URL.<br>
