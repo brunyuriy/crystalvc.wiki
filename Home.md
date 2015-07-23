@@ -10,10 +10,7 @@ When developers collaborate, they often run into conflicts.  Crystal runs in the
 
 <ul><li>In this tool paper, we discuss Crystal's precision and unobtrusiveness.<br>  Y. Brun, R. Holmes, M. D. Ernst, and D. Notkin (2011), <a href="http://people.cs.umass.edu/~brun/pubs/pubs/Brun11fse-tool-demo.pdf">"Crystal: Precise and Unobtrusive Conflict Warnings"</a>, In proceedings of <a href='http://2011.esec-fse.org/'>ESEC/FSE 2011</a> tool demonstration track.</li></ul>
 
-  * In this paper, we introduce _speculative analysis_, which gives developers feedback on the outcomes of actions they have not yet performed and allows the developers to make well-informed decisions.<br>  Y. Brun, R. Holmes, M. D. Ernst, and D. Notkin (2010), <a href='http://www.cs.washington.edu/homes/brun/pubs/pubs/Brun10foser.pdf'>"Speculative Analysis: Exploring Future States of Software"</a>, In proceedings of <a href='http://fse18.cse.wustl.edu/foserprogram.html'>FoSER 2010</a>, pp. 59-63. <a href='http://dx.doi.org/10.1145/1882362.1882375'>doi: 10.1145/1882362.1882375</a></li></ul>
-
-<h2>Latest news ##
-  * Starting with version 2.0, Crystal supports Git and Mercurial.
+  * In this paper, we introduce _speculative analysis_, which gives developers feedback on the outcomes of actions they have not yet performed and allows the developers to make well-informed decisions.<br>  Y. Brun, R. Holmes, M. D. Ernst, and D. Notkin (2010), <a href="http://people.cs.umass.edu/~brun/pubs/pubs/Brun10foser.pdf">"Speculative Analysis: Exploring Future States of Software"</a>, In proceedings of <a href='http://fse18.cse.wustl.edu/foserprogram.html'>FoSER 2010</a>, pp. 59-63. <a href='http://dx.doi.org/10.1145/1882362.1882375'>doi: 10.1145/1882362.1882375</a></li></ul>
 
 ## Contacts ##
 
