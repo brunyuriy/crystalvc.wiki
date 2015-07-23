@@ -14,7 +14,7 @@ Sign up for [Dropbox](http://www.dropbox.com) and install the application.
 
 We will call the Dropbox folder MY\_DROPBOX\_FOLDER. It defaults to ~/Dropbox/ under Unix-like environments, and to My Dropbox under Windows.
 
-If you are a Linux user and need to install Dropbox without root access, see [this page](InstallingDropboxWithoutRootPrivileges.md).
+If you are a Linux user and need to install Dropbox without root access, see <https://github.com/brunyuriy/crystalvc/wiki/InstallingDropboxWithoutRootPrivileges>
 
 <a name="Create_the_Dropbox_folder"></a>
 # 2. Create the Dropbox folder #
