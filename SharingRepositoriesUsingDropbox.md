@@ -23,7 +23,7 @@ Only one person has to perform this step, but it must be performed before anyone
 
 In MY\_DROPBOX\_FOLDER, create a folder called PROJECT.
 
-Follow the instructions at [Link your repository to Dropbox](SharingRepositoriesUsingDropbox#Link_your_repository_to_Dropbox.md) for the master repository, using the folder name "master" and the location of the master repository.
+Follow the instructions at [Link your repository to Dropbox](#Link_your_repository_to_Dropbox) for the master repository, using the folder name "master" and the location of the master repository.
 
 At http://www.dropbox.com, select the PROJECT folder and click on "shared folder options". Share the folder with the other relevant users. (You may also use the "Invite to Dropbox" link from the "get started" tab on http://www.dropbox.com to send them an official invite to Dropbox, but this is not necessary.)
 
@@ -54,12 +54,12 @@ Send email to your collaborators with a link to this document, and telling them 
 
 > where WORKING\_COPY is the "working copy" or "repository root" — the directory that contains a `.hg/` subdirectory, which is the repository itself.
 
-> 3.3. Tell your collaborators about the new MY\_DROPBOX\_FOLDER/PROJECT/jsmith/PROJECT folder, so that they can add it to their [Crystal configuration file](SharingRepositoriesUsingDropbox#Use_Crystal_with_Dropbox.md).
+> 3.3. Tell your collaborators about the new MY\_DROPBOX\_FOLDER/PROJECT/jsmith/PROJECT folder, so that they can add it to their [Crystal configuration file](#Use_Crystal_with_Dropbox).
 
 <a name="Use_Crystal_with_Dropbox"></a>
 # 4. Use Crystal with Dropbox #
 
-Download and set up [Crystal](http://crystalvc.googlecode.com), as described in the [user manual](CrystalUserManual.md).
+Download and set up [Crystal](https://github.com/brunyuriy/crystalvc), as described in the [user manual](https://github.com/brunyuriy/crystalvc/wiki/CrystalUserManual).
 
 When you set up the configuration file, use each of your collaborators' directories, such as
 
