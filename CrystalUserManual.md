@@ -22,7 +22,7 @@
   * [Acknowledgements](CrystalUserManual#Acknowledgements.md)
   * [Contacts](CrystalUserManual#Contacts.md)
 
-
+<a name="Goal:_Increased_developer_awareness_of_conflicts"></a>
 # Goal: Increased developer awareness of conflicts #
 
 When two or more developers collaborate, it is possible for their independent changes to conflict — either syntactically as a version control conflict or behaviorally if the changes merge cleanly but have unintended interactions.
@@ -38,6 +38,7 @@ Crystal examines commits. It does not examine your working copy — your uncommi
 
 [Download Crystal](http://crystalvc.googlecode.com/hg/webpage/crystal.jar)
 
+<a name="How_to_run_Crystal"></a>
 # How to run Crystal #
 
 To run Crystal, either double click the crystal.jar file or execute from the command line:
@@ -46,6 +47,7 @@ To run Crystal, either double click the crystal.jar file or execute from the com
 
 Crystal runs as an icon in your task bar. Click on the icon to see the full client and more options.
 
+<a name="Download_and_installation"></a>
 ## Download and installation ##
 
 Crystal has the following requirements:
@@ -61,6 +63,7 @@ To install Crystal:
   * The first time that you run Crystal, it will complain that your configuration file is invalid and give you instructions on how to fix it. You can do so either via a GUI that creates the configuration file for you, or by editing the configuration file directly. See below for the configuration file format.
   * Restart Crystal.
 
+<a name="Preventing_Crystal_from_asking_for_a_password"></a>
 ## Preventing Crystal from asking for a password ##
 
 If accessing the remote repositories in your configuration file prompts you for a password, then Crystal will forward that prompt to you. Crystal accesses these repositories frequently — by default, every 10 minutes for each repository.
@@ -70,6 +73,7 @@ Depending on how you access your repositories, there are ways to get around ente
 If you use ssh to access the repositories, you can use the instructions for plink (comes with the Windows installation of Mercurial and Git) or instructions for ssh agent.
 If you use http or https to access the repositories, you can enter the passwords in plain text in your Mercurial or Git configuration file.
 
+<a name="What_Crystal_displays"></a>
 # What Crystal displays #
 
 This is a screen shot of the main Crystal window.
@@ -78,6 +82,7 @@ This is a screen shot of the main Crystal window.
 
 Crystal displays four types of information: local state, relationship, possible action, and guidance.
 
+<a name="Local_state"></a>
 ## Local state ##
 
 The "local state", shown below the project name, describes the working copy. It shows a command that can be run on the working copy.
@@ -86,6 +91,7 @@ The "local state", shown below the project name, describes the working copy. It 
   1. If there are unresolved conflicts, it shows hg fetch
   1. Otherwise, it is blank
 
+<a name="Relationship"></a>
 ## Relationship ##
 
 There are seven possible relationships (plus two descriptors) between the developer's repository and that of a collaborate. This relationship determines the shape of the icon Crystal displays.  Each relationship may come in one of three shadings.
@@ -110,13 +116,15 @@ The icons' shading has the following meaning:<br>
 <tr><td> Hollow <br> <img src='http://crystalvc.googlecode.com/hg/src/crystal/client/images/128X128/cannot/same.png' alt='hollow green checkmark' height='48'> <img src='http://crystalvc.googlecode.com/hg/src/crystal/client/images/128X128/cannot/behind.png' alt='hollow green down arrow' height='48'> <img src='http://crystalvc.googlecode.com/hg/src/crystal/client/images/128X128/cannot/ahead.png' alt='hollow green up arrow' height='48'> <img src='http://crystalvc.googlecode.com/hg/src/crystal/client/images/128X128/cannot/merge.png' alt='hollow yellow merge' height='48'> <img src='http://crystalvc.googlecode.com/hg/src/crystal/client/images/128X128/cannot/mergeconflict.png' alt='hollow red merge' height='48'> <img src='http://crystalvc.googlecode.com/hg/src/crystal/client/images/128X128/cannot/compileconflict.png' alt='hollow red merge with B' height='48'> <img src='http://crystalvc.googlecode.com/hg/src/crystal/client/images/128X128/cannot/testconflict.png' alt='hollow red merge with T' height='48'> </td><td> You cannot be the one who affects this relationship, neither now nor later.</td></tr></tbody></table>
 
 
-In the task bar, Crystal displays the most severe relationship icon that appears anywhere in the full window.<br>
-<br>
-<h2>Action</h2>
+In the task bar, Crystal displays the most severe relationship icon that appears anywhere in the full window.
 
-Holding the mouse over an icon displays a tool tip. At the top of the tool tip, Crystal shows the action the developer may perform, if one is available (e.g., hg commit, hg merge, hg fetch, and hg push).<br>
-<br>
-<h2>Guidance</h2>
+<a name="Action"></a>
+## Action ##
+
+Holding the mouse over an icon displays a tool tip. At the top of the tool tip, Crystal shows the action the developer may perform, if one is available (e.g., hg commit, hg merge, hg fetch, and hg push).
+
+<a name="Guidance"></a>
+## Guidance ##
 
 There are five types of guidance Crystal displays:<br>
 <br>
@@ -126,8 +134,8 @@ There are five types of guidance Crystal displays:<br>
 </li><li>onsequences: the new relationship after the developer executes the available action. Crystal displays this information in the tool tip.<br>
 </li><li>ase: Whether another developer may have an easier time affecting this relationship. Crystal does not yet display this information in the tool tip, but future versions will.</li></ol>
 
-
-<h1>Configuration file format</h1>
+<a name="Configuration_file_format"></a>
+# Configuration file format #
 
 The Crystal configuration file is an XML file that describes the locations of the scratch space, the <code>hg</code> executable, and the repositories Crystal monitors. On a Unix-like environment, it appears in <code>~/.conflictClient.xml</code>. On a Windows environment, it appears in the user's home directory, e.g., <code>%UserProfile%\.conflictClient.xml</code>.<br>
 <br>
@@ -171,7 +179,8 @@ The <code>source</code> element has four attributes. The first two are required 
 </li><li><code>commonParent</code>: the shortName of the repository that is the common parent between your repository and the repository this source element represents. Most often, the common parent is the master repository. Crystal needs to know the common parent to determine the guidance information; if you do not supply the commonParent attribute, Crystal will not report any guidance and all relationship icons will appear solid.<br>
 </li><li><code>RemoteHG</code>: only necessary if the <code>--remotecmd</code> option is necessary to specify the path to <code>hg</code> on the server where the repository this source element represents resides; the value of this element is passed directly to the <code>hg</code> command with the <code>--remotecmd</code> option.</li></ul>
 
-<h1>Making your repository available to your co-workers</h1>
+<a name="Making_your_repository_avaliable_to_your_co-workers"></a>
+# Making your repository available to your co-workers #
 
 The more of your co-workers' repositories you have read access to, the more useful Crystal will be. This section explains how to make your repositories (your clones) available to a co-worker.<br>
 <br>
@@ -190,7 +199,8 @@ Http sharing<br>
 <ul><li>To make your repository accessible via http, one way is to make a symbolic link from your <code>~/public_html</code> (or similar) directory (this may require changing access permissions so the web server can read your repository).<br>
 </li><li>If you make a copy of your repository, then don't forget to make <code>.../accessible-path/</code> and all subdirectories readable by the web server (example: <code>chmod -R og+r .../accessible-path</code>), and also enable the web server to show a directory listing to the <code>hg</code> client (example: add <code>+Indexes</code> to file <code>.../accessible-path/.htaccess</code>).</li></ul></blockquote>
 
-<h2>Making a copy of your repository</h2>
+<a name="Making_a_copy_of_your_repository"></a>
+## Making a copy of your repository ##
 
 If you choose to make a copy of your repository in an accessible location, then the more frequently you update the copy, the more useful Crystal is. Here is a line you can place in your crontab file to automate the task:<br>
 <br>
@@ -202,7 +212,8 @@ The <code>.hg</code> directory will end up as <code>.../accessible-path/.hg</cod
 <br>
 The <code>rsync</code> program even permits the destination path to be on a different computer, in which case it looks like <code>machinename:filename</code>, for example <code>barb.cs.washington.edu:/homes/gws/mernst/www/crystal-repositories/...</code>
 
-<h1>Troubleshooting</h1>
+<a name="Troubleshooting"></a>
+# Troubleshooting #
 
 <ul><li>If Crystal complains that it cannot load the <code>.conflictClient.xml</code> file and the error message contains "<code>&gt; &gt; &gt; null</code>", your <code>.conflictClient.xml</code> file is invalid:<br>
 <ul><li>Make sure there is a <code>&lt;?xml ... &gt;</code> element.<br>
@@ -212,19 +223,24 @@ The <code>rsync</code> program even permits the destination path to be on a diff
 <ul><li>Make sure you have the latest version of Mercurial. Crystal will let you know the oldest compatible version. Repositories created with newer versions do not always operate with older versions of the tool.<br>
 </li><li>If you created a symbolic link to your <code>.hg</code> directory, make sure it actually points where you think it does by browsing it.</li></ul></li></ul>
 
-<h1>Log files</h1>
+<a name="Log_files"></a>
+# Log files #
 
-Crystal maintains two log files to help with diagnosing unexpected problems. One is a plain text log that is easy to read (<code>.conflictClientLog.log</code>) and the other is an XML log that can be more easily analyzed programmatically (<code>.conflictClientLog.xml</code>). On a Unix-like environment, these appear in <code>~/</code>. On a Windows environment, these appears in the user's home directory <code>%UserProfile%\</code>.<br>
-<br>
-<h1>Publications</h1>
+Crystal maintains two log files to help with diagnosing unexpected problems. One is a plain text log that is easy to read (<code>.conflictClientLog.log</code>) and the other is an XML log that can be more easily analyzed programmatically (<code>.conflictClientLog.xml</code>). On a Unix-like environment, these appear in <code>~/</code>. On a Windows environment, these appears in the user's home directory <code>%UserProfile%\</code>.
+
+<a name="Publications"></a>
+# Publications #
 
 See the <a href='https://github.com/brunyuriy/crystalvc/wiki/Publications'>publications</a> page for the most recent list of publications about Crystal.<br>
 <br>
-<h1>Acknowledgements</h1>
 
-This work is supported by Microsoft Research through the Software Engineering Innovation Foundation grant, by the National Science Foundation under Grant# 0963757 and Grant #0937060 to the Computing Research Association for the CIFellows Project, by the National Science and Engineering Research Council Postdoctoral Fellowship, and by IBM through a John Backus Award.<br>
-<br>
-<h1>Contacts</h1>
+<a name="Acknowledgements"></a>
+# Acknowledgements #
+
+This work is supported by Microsoft Research through the Software Engineering Innovation Foundation grant, by the National Science Foundation under Grant# 0963757 and Grant #0937060 to the Computing Research Association for the CIFellows Project, by the National Science and Engineering Research Council Postdoctoral Fellowship, and by IBM through a John Backus Award.
+
+<a name="Contacts"></a>
+# Contacts #
 
 Crystal is designed and developed by<br>
 <a href='http://people.cs.umass.edu/~brun'>Yuriy Brun</a>, <a href='http://www.cs.ubc.ca/~rtholmes/'>Reid Holmes</a>, <a href='http://www.cs.washington.edu/homes/mernst'>Michael Ernst</a>, and <a href='http://www.cs.washington.edu/homes/notkin'>David Notkin</a>.<br>
