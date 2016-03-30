@@ -163,8 +163,8 @@ A configuration file consists of a single XML element: <code>ccConfig</code>. Th
 The project XML element has 7 attributes; the first three are required and the last four are optional.<br>
 <br>
 <ul><li><code>ShortName</code>: the name of the project that Crystal will display on the left side on the main window<br>
-</li><li><code>Kind</code>: the DVCS; currently, must be HG<br>
-</li><li><code>Clone</code>: the path to your local repository. This may be any address that is a valid argument to the <code>hg clone</code> command. Typically, this is a local path to a directory that contains a <code>.hg</code> directory.<br>
+</li><li><code>Kind</code>: the DVCS; HG or GIT<br>
+</li><li><code>Clone</code>: the path to your local repository. This may be any address that is a valid argument to the <code>hg clone</code> or <code>git clone</code> command. Typically, this is a local path to a directory that contains a <code>.hg</code> or <code>.git</code> directory.<br>
 </li><li><code>parent</code>: the shortName of the repository that is your repository's parent; that is, the default place you push to and pull from. Crystal needs to know the parent to determine your possible actions; if you do not supply the parent attribute, Crystal will not report the action information.<br>
 </li><li><code>RemoteHG</code>: necessary only if the <code>--remotecmd</code> option is necessary to specify the path to <code>hg</code> on the server where your local repository resides; the value of this element is passed directly to the <code>hg</code> command with the <code>--remotecmd</code> option.<br>
 </li><li><code>compile</code>: a command to execute to compile the project, such as "<code>make</code>"<br>
